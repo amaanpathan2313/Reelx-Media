@@ -80,7 +80,7 @@ const CtaBanner = () => {
             </div>
             <div className="cta__trust-divider" />
             <div className="cta__trust-item">
-              <span className="cta__trust-num">₹50M+</span>
+              <span className="cta__trust-num">5CR+</span>
               <span className="cta__trust-label">Revenue Generated</span>
             </div>
             <div className="cta__trust-divider" />
