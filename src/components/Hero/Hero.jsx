@@ -197,43 +197,31 @@ const Hero = () => {
                 </div>
               </div>
 
-              {/* Floating stat cards */}
-              <motion.div
-                className="hero__float-card hero__float-card--1"
-                animate={{ y: [0, -12, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-              >
+              {/* Stat cards (floating animation turned off) */}
+              <div className="hero__float-card hero__float-card--1">
                 <div className="hero__float-icon">📈</div>
                 <div>
                   <div className="hero__float-num">+340%</div>
                   <div className="hero__float-label">Quarterly
                     Revenue Growth</div>
                 </div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                className="hero__float-card hero__float-card--2"
-                animate={{ y: [0, 10, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-              >
+              <div className="hero__float-card hero__float-card--2">
                 <div className="hero__float-icon">🎯</div>
                 <div>
                   <div className="hero__float-num">40+</div>
                   <div className="hero__float-label">Brands Served</div>
                 </div>
-              </motion.div>
+              </div>
 
-              <motion.div
-                className="hero__float-card hero__float-card--3"
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-              >
+              <div className="hero__float-card hero__float-card--3">
                 <div className="hero__float-icon">📸</div>
                 <div>
                   <div className="hero__float-num">4000+</div>
                   <div className="hero__float-label">Reels Delivered</div>
                 </div>
-              </motion.div>
+              </div>
             </div>
 
             {/* Card glow */}
