@@ -275,6 +275,36 @@ img { max-width: 100%; }
   :root { --section-pad: 40px; }
   .container { padding: 0 20px; }
 
+  /* Disable entrance/loading animations on mobile - page and sections appear directly */
+  .hero__content,
+  .hero__badge,
+  .hero__heading-line,
+  .hero__heading-typed-wrap,
+  .hero__desc,
+  .hero__actions,
+  .hero__trust,
+  .hero__visual,
+  .navbar,
+  .about__content,
+  .about__grid,
+  .before-after__header,
+  .before-after__container-card,
+  .brands__header,
+  .brands__grid,
+  .cta__inner,
+  .work__header,
+  .work__step-card,
+  .photo-results__header,
+  .portfolio__header,
+  .services__header,
+  .services__card,
+  .stats__header,
+  .testi__header {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
   /* Budget Mobile GPU Optimization: Disable heavy real-time Gaussian backdrop-blur */
   .photo-results__horizontal-card,
   .before-after__container-card,

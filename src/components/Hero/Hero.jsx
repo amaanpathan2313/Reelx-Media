@@ -17,6 +17,8 @@ const trustLogos = [
 
 const whatsappUrl = `https://wa.me/917039469780?text=${encodeURIComponent('Hi, I want to book your consultation ')}`
 
+const isMobile = typeof window !== 'undefined' && window.innerWidth < 768
+
 const Hero = () => {
   const videoRef = useRef(null)
 
@@ -34,15 +36,15 @@ const Hero = () => {
         {/* Left Content */}
         <motion.div
           className="hero__content"
-          initial={{ opacity: 0, y: 60 }}
+          initial={isMobile ? false : { opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, ease: 'easeOut' }}
+          transition={isMobile ? { duration: 0 } : { duration: 0.9, ease: 'easeOut' }}
         >
           <motion.div
             className="hero__badge"
-            initial={{ opacity: 0, scale: 0.8 }}
+            initial={isMobile ? false : { opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.2, duration: 0.5 }}
+            transition={isMobile ? { duration: 0 } : { delay: 0.2, duration: 0.5 }}
           >
             <div className="hero__badge-icon-box">
               <svg
@@ -73,17 +75,17 @@ const Hero = () => {
           <h1 className="hero__heading">
             <motion.span
               className="hero__heading-line"
-              initial={{ opacity: 0, x: -40 }}
+              initial={isMobile ? false : { opacity: 0, x: -40 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.3, duration: 0.7 }}
+              transition={isMobile ? { duration: 0 } : { delay: 0.3, duration: 0.7 }}
             >
               We Don't Just
             </motion.span>
             <motion.span
               className="hero__heading-line"
-              initial={{ opacity: 0, x: -40 }}
+              initial={isMobile ? false : { opacity: 0, x: -40 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.4, duration: 0.7 }}
+              transition={isMobile ? { duration: 0 } : { delay: 0.4, duration: 0.7 }}
             >
               Create{' '}
               <TypeAnimation
@@ -105,9 +107,9 @@ const Hero = () => {
             </motion.span>
             <motion.span
               className="hero__heading-line hero__heading-line--accent"
-              initial={{ opacity: 0, x: -40 }}
+              initial={isMobile ? false : { opacity: 0, x: -40 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.5, duration: 0.7 }}
+              transition={isMobile ? { duration: 0 } : { delay: 0.5, duration: 0.7 }}
             >
               We{' '}
               <span className="gradient-text">Grow Your Revenue</span>
@@ -116,17 +118,17 @@ const Hero = () => {
 
           <motion.p
             className="hero__desc"
-            initial={{ opacity: 0 }}
+            initial={isMobile ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 0.7, duration: 0.7 }}
+            transition={isMobile ? { duration: 0 } : { delay: 0.7, duration: 0.7 }}
           >
             We turn your business potential into powerful brands, loyal customers, and measurable growth.          </motion.p>
 
           <motion.div
             className="hero__actions"
-            initial={{ opacity: 0, y: 20 }}
+            initial={isMobile ? false : { opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9, duration: 0.6 }}
+            transition={isMobile ? { duration: 0 } : { delay: 0.9, duration: 0.6 }}
           >
             <a
               href={whatsappUrl}
@@ -151,9 +153,9 @@ const Hero = () => {
           {/* Trust badges */}
           <motion.div
             className="hero__trust"
-            initial={{ opacity: 0 }}
+            initial={isMobile ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1.1, duration: 0.6 }}
+            transition={isMobile ? { duration: 0 } : { delay: 1.1, duration: 0.6 }}
           >
             <div className="hero__trust-avatars">
               {trustLogos.map((logo, index) => (
@@ -176,9 +178,9 @@ const Hero = () => {
         {/* Right Visual */}
         <motion.div
           className="hero__visual"
-          initial={{ opacity: 0, x: 60 }}
+          initial={isMobile ? false : { opacity: 0, x: 60 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ delay: 0.4, duration: 0.9, ease: 'easeOut' }}
+          transition={isMobile ? { duration: 0 } : { delay: 0.4, duration: 0.9, ease: 'easeOut' }}
         >
           {/* 3D Video mockup */}
           <div className="hero__video-card">

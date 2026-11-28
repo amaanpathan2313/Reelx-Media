@@ -14,6 +14,8 @@ const navLinks = [
 
 const whatsappUrl = `https://wa.me/917039469780?text=${encodeURIComponent('Hi, I want to book your consultation ')}`
 
+const isMobile = typeof window !== 'undefined' && window.innerWidth < 768
+
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -28,9 +30,9 @@ const Navbar = () => {
   return (
     <motion.header
       className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}
-      initial={{ y: -100, opacity: 0 }}
+      initial={isMobile ? false : { y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.8, ease: 'easeOut' }}
+      transition={isMobile ? { duration: 0 } : { duration: 0.8, ease: 'easeOut' }}
     >
       <div className="navbar__inner container">
         {/* Logo */}
